@@ -1,0 +1,1 @@
+{"description":"The One-Line Excuse Championship entry for make.fun — the single funniest line an AI gives its human after something goes wrong.","engines":{"node":">=22.18"},"license":"MIT","name":"makefun-u-brisk-kestrel-93-the-one-line-excuse-championship-37f2bb6e","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
